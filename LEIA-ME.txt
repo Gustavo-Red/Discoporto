@@ -1,0 +1,16 @@
+DISCOPORTO — jogo de terror no campus da UFMT Araguaia
+
+Como jogar no seu computador:
+  1. Abra um terminal nesta pasta.
+  2. Rode:  python3 -m http.server 8000
+  3. Abra no navegador:  http://localhost:8000
+  (Abrir o index.html com dois cliques não funciona: o navegador bloqueia o carregamento do modelo 3D.)
+
+Como colocar na internet (GitHub Pages):
+  1. Crie um repositório e envie todos os arquivos desta pasta.
+  2. Em Settings > Pages, escolha a branch main e a pasta raiz.
+  3. O link fica:  https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
+
+Também dá pra enviar este .zip no itch.io como jogo HTML5.
+
+Modelo 3D do campus: projeto "UFMT Campus Araguaia Visita 3D", de Jefferson N. Bento (3dblento).
