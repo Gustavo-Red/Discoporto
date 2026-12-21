@@ -32,8 +32,6 @@ Fiz este jogo **só por diversão**: pra brincar com o Claude (a IA da Anthropic
 
 Não é um projeto comercial, não tem fins lucrativos e não tem nenhuma ligação oficial com a UFMT.
 
-O código foi escrito pelo Claude a partir das minhas ideias e pedidos ao longo de uma conversa: o cenário, a história, os aliens, o que dava medo e o que não dava. A ideia começou como um jogo no estilo *Slender: The Eight Pages* e ganhou vida própria.
-
 ## O que tem no jogo
 
 - **O campus de verdade**, com os blocos, ruas, árvores e a Serra Azul com o Cristo no horizonte, a leste-nordeste.
