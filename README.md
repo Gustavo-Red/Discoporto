@@ -4,7 +4,7 @@ Jogo de terror em primeira pessoa que roda no navegador, ambientado à noite no 
 
 Às 23h47 uma luz desce da Serra Azul, a energia do campus cai e o portão eletrônico trava com você do lado de dentro. Aliens altos e magros começam a andar entre os blocos. Para sair, você precisa achar 8 itens espalhados pelo campus, que mudam a cada partida, sem ser pego.
 
-**▶ Jogar:** https://gustavo-red.github.io/Discoporto/ (funciona melhor no computador, com fone de ouvido)
+**▶ Jogar:** https://gustavo-red.github.io/discoporto/ (funciona melhor no computador, com fone de ouvido)
 
 ---
 
@@ -24,6 +24,8 @@ Fiz este jogo **só por diversão**: pra brincar com o Claude (a IA da Anthropic
 
 Não é um projeto comercial, não tem fins lucrativos e não tem nenhuma ligação oficial com a UFMT.
 
+O código foi escrito pelo Claude a partir das minhas ideias e pedidos ao longo de uma conversa: o cenário, a lenda, os aliens, o que dava medo e o que não dava.
+
 ## Controles
 
 | Tecla | Ação |
@@ -33,7 +35,7 @@ Não é um projeto comercial, não tem fins lucrativos e não tem nenhuma ligaç
 | Shift | correr (faz barulho) |
 | C | agachar (silencioso e mais difícil de ver) |
 | F | ligar/desligar a lanterna (eles veem a luz de longe) |
-| E | pegar item · entrar/sair do armário |
+| E | pegar item · abrir/fechar porta · entrar/sair do armário |
 | G | jogar pedra (faz barulho onde cair e distrai os aliens) |
 
 **Dicas:** quando um alien grita, ele vai vir atrás de você. Corra, vire a esquina de um prédio, apague a lanterna e se esconda: num armário, no meio dos arbustos ou agachado no escuro. Cuidado com o holofote do disco voador.
@@ -61,8 +63,8 @@ E abra `http://localhost:8000` no navegador.
 |---|---|
 | `index.html` | o jogo |
 | `campus.glb` | modelo 3D do campus (de Jefferson N. Bento, convertido) |
-| `floors.u8.gz`, `walls.u8.gz`, `interior.bits.gz`, `reach.u8.gz`, `nav.bits.gz` | mapas de chão, paredes e navegação |
-| `world.json` | portas, armários, pontos dos itens e outros dados do mapa |
+| `floors.u8.gz`, `walls.u8.gz`, `interior.bits.gz`, `reach.u8.gz`, `nav.bits.gz`, `furn.bits.gz` | mapas de chão, paredes, móveis e navegação |
+| `world.json` | salas, móveis, portas, armários, pontos dos itens e outros dados do mapa |
 
 ---
 
