@@ -24,8 +24,6 @@ Fiz este jogo **só por diversão**: pra brincar com o Claude (a IA da Anthropic
 
 Não é um projeto comercial, não tem fins lucrativos e não tem nenhuma ligação oficial com a UFMT.
 
-O código foi escrito pelo Claude a partir das minhas ideias e pedidos ao longo de uma conversa: o cenário, a lenda, os aliens, o que dava medo e o que não dava.
-
 ## Controles
 
 | Tecla | Ação |
