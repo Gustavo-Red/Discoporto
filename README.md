@@ -4,7 +4,7 @@ Jogo de terror em primeira pessoa que roda no navegador, ambientado à noite no 
 
 Às 23h47 uma luz desce da Serra Azul, a energia do campus cai e o portão eletrônico trava com você do lado de dentro. Aliens altos e magros começam a andar entre os blocos. Para sair, você precisa achar 8 itens espalhados pelo campus, que mudam a cada partida, sem ser pego.
 
-**▶ Jogar:** https://gustavo-red.github.io/discoporto/ (funciona melhor no computador, com fone de ouvido)
+**▶ Jogar:** https://gustavo-red.github.io/Discoporto/ (funciona melhor no computador, com fone de ouvido)
 
 ---
 
